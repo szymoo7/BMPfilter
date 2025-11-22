@@ -1,0 +1,4 @@
+# ninja log v5
+0	110	7855218306335942	CMakeFiles/filter.dir/filter.c.obj	dee658f494788796
+5	119	7855218306432425	CMakeFiles/filter.dir/helpers.c.obj	59376e2a259dbe39
+120	248	7855218307660673	filter.exe	ff66f55906f3d63b
